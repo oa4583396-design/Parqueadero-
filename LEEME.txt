@@ -1,0 +1,10 @@
+PARQUEADERO V8 — instalación
+1. En V7, Ajustes > Descargar copia JSON. Guarda ese respaldo de forma privada.
+2. Con ayuda de un adulto responsable, crea un proyecto Supabase y un usuario administrador en Authentication > Users. Copia su UUID. Desactiva el registro público de usuarios.
+3. Abre configurar.sql en un editor y sustituye las tres apariciones del UUID de ceros por el UUID del administrador. Ejecuta el SQL en SQL Editor.
+4. Edita conexion.js: URL del proyecto y clave pública publishable (o anon). Nunca uses claves secretas/service_role ni contraseñas en GitHub.
+5. Sube parqueadero_v8.html, registro.html y conexion.js a la misma carpeta del repositorio GitHub Pages existente. No borres V7. No publiques el respaldo JSON.
+6. Abre parqueadero_v8.html desde la misma dirección base de GitHub Pages y navegador que V7. Usa Ajustes > Restaurar copia si no aparecen los datos previos.
+7. En Solicitudes, inicia sesión con tu usuario administrador. Copia el enlace del formulario. Prueba con datos ficticios desde otro celular. Actualiza solicitudes y aprueba. Verifica en Mensualidades: debe aparecer sin pago. Registra el pago solo después de recibirlo.
+8. Antes de compartir con clientes reales, añade al formulario los datos de contacto del responsable y política de privacidad, configura protección contra abuso y revisa permisos. El formulario es público; no tiene CAPTCHA. El acceso de administrador protege las solicitudes remotas, no la base local de la V7. Usa un dispositivo privado.
+IMPORTANTE: solo se sincronizan solicitudes; clientes aprobados, pagos y demás registros siguen locales. Administra las aprobaciones desde un único dispositivo. No se ha probado contra un proyecto Supabase real. No se ha publicado ningún cambio en GitHub.
